@@ -1,1 +1,5 @@
 <!-- announcements are currently shown only in logistics related pages -->
+
+::: callout-caution
+Page under construction: information on this page may change.
+:::

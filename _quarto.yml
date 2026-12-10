@@ -24,36 +24,26 @@ website:
           - auto: "w02_discrete_bayes/*"
           - text: "Exercises"
             file: exercises/ex02.qmd
-          - text: "Challenge"
-            file: challenges/ch02.qmd
       - section: "A first look at PPLs"
         contents: 
           - auto: "w03_ppl/*"
           - text: "Exercises"
             file: exercises/ex03.qmd
-          - text: "Challenge"
-            file: challenges/ch03.qmd
       - section: "The joy of probabilistic modelling"
         contents: 
           - auto: "w04_glms/*"
           - text: "Exercises"
             file: exercises/ex04.qmd
-          - text: "Challenge"
-            file: challenges/ch04.qmd
       - section: "Some theory"
         contents: 
           - auto: "w05_properties/*"
           - text: "Exercises"
             file: exercises/ex05.qmd
-          - text: "Challenge"
-            file: challenges/ch05.qmd
       - section: "Hierarchical models"
         contents: 
           - auto: "w06_hierarchical/*"
           - text: "Exercises"
             file: exercises/ex06.qmd
-          - text: "Challenge"
-            file: challenges/ch06.qmd
       - section: "Quiz 1"
         contents: 
           - auto: "w07_quiz1/*"
@@ -67,8 +57,6 @@ website:
           - auto: "w09_workflow/*"
           - text: "Exercises"
             file: exercises/ex08.qmd
-          - text: "Challenge"
-            file: challenges/ch08.qmd
       - section: "Modelling techniques"
         contents: 
           - auto: "w10_modelling/*"
@@ -80,15 +68,11 @@ website:
           - auto: "w12_mcmc2/*"
           - text: "Exercises"
             file: exercises/ex09.qmd
-          - text: "Challenge"
-            file: challenges/ch09.qmd
       - section: "Advanced inference"
         contents: 
           - auto: "w13_advanced_infer/*"
           - text: "Exercises"
             file: exercises/ex10.qmd
-          - text: "Challenge"
-            file: challenges/ch10.qmd
       - section: "Annexes"
         contents: 
           - auto: "annexes/*"

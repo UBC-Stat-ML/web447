@@ -65,9 +65,6 @@ The simplest way of building credible intervals:
 ![](../images/HDI.png){width="800"}
 
 
-**Challenge:** implement a function taking as input a posterior PMF (as a vector), a level, and returns an HDI. [Details here.](../challenges/ch02.qmd)
-
-
 ## Credible interval
 
 When we move to continuous random variables, $T$ will often be an interval, i.e. $T = [L, R]$ for some left and right end points $L$ and $R$. 

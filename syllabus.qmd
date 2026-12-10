@@ -9,6 +9,7 @@ editor:
 
 
 
+
 ## Course description
 
 Bayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.
@@ -24,14 +25,15 @@ Note: this course was called 447C in previous years.
 
 ## Lecture time and place
 
-**Lecture dates:** Tuesday and Thursday, 9:30-11:00. See {{< var canvas >}} for location. [Detailed schedule](schedule.qmd)
+**Lecture dates:** See {{< var canvas >}}. [Detailed schedule](schedule.qmd)
 
 
 ## Teaching team
 
--   [Alexandre Bouchard-Côté (Instructor)](https://www.stat.ubc.ca/~bouchard/index.html)
--   [Caden Hewlett (TA)](https://ca.linkedin.com/in/caden-hewlett-841558168)
--   Junsong Tang (TA)
+-   [Alexandre Bouchard-Côté (Co-Instructor)](https://www.stat.ubc.ca/~bouchard/index.html)
+-   [Charles Margossian (Co-Instructor)](https://charlesm93.github.io/)
+-   [Caden Hewlett (TA)](mailto:caden.hewlett@stat.ubc.ca)
+-   [Carlo Ruggeri (TA)](mailto:carlo.ruggeri@stat.ubc.ca)
 
 
 
@@ -75,46 +77,37 @@ Additional readings and case studies will be drawn from other textbooks that are
 
 Click on each item for details.
 
--   **Participation**: 7%. Each week, do at least **one** of:
-    - Weekly reading assignment: ask one thoughtful question, or participate meaningfully in an answer/discussion thread about [**the readings**](schedule.qmd) on {{< var piazza >}}, or,
-    - go to a **lab** or **office hour** on that week and fill the sign up sheet, or,
-    - if you really do not have any question, post a comment, e.g., website you found useful to learn the material.
--   **Low-stake questions**: 8%. In-class iClicker questions: binary participation points (attempted vs not), unless your score is indistinguishable from random.[^1] Setup iClicker Cloud on {{< var canvas >}}. See also **challenge questions** below. 
--   **Homework exercises**: 15%
+-   **iClicker**: 5% (participation)
+-   **Lab attendance**: 5%. Make sure to fill the sign up sheet. 
+-   **Homework exercises**: 10%
     -   Weekly (look for the 'Exercises' page for the corresponding week on this website).
+    -   Only lightly graded, but provides strong preparation for the quizzes. 
     -   Submit on {{< var canvas >}}.
--   **Quizzes** (2 x 20%): 40%
+-   **Quizzes** (2 x 25%): 50%
     -   In-class, closed-book. 
-    -   Dates: February 24 and March 24
+    -   Dates: please check the [detailed schedule](schedule.qmd) before the course drop period. Missing one quiz results in the grade of zero for that component (i.e., a loss of 25%) and **there are no make up quiz**.
 -   [**Final project**](project.qmd): 30%
+    -   Team project, including a written report and an oral examination.
+    -   Report due: Wednesday, April 14.
+    -   In-person oral examinations: Monday, April 19 and Tuesday, April 20 (in the exam period). Do not make travel plans until making sure you can sign up for one slot that does not conflict with another exam, as remote oral examination is not allowed. 
 
-[^1]: How is it possible to determine if a score is indistinguishable from random? This is exactly the kind of 
-      problem you will be able to solve after taking this course. We will cover a Bayesian hierarchical model that 
-      can do that in week 10 of this course. 
 
-For the participation and homework, we will drop the lowest week. For the iClicker, we will automatically skip up to two missed lectures. Do not ask for additional accommodations, this is the accommodation, i.e., keep these for sick days/unforeseen circumstances. On the positive side, no need to ask for permission/provide doctor's note, this will be done automatically for everyone.
+For the exercise and lab, we will drop the lowest grade week. For the iClicker, we will automatically skip up to two missed lectures. Do not ask for additional accommodations, this is the accommodation, i.e., keep these for sick days/unforeseen circumstances. On the positive side, no need to ask for permission/provide doctor's note, this will be done automatically for everyone.
 
-For exercise grading, I will take the $\max(\text{mean}(e_1, e_2, ...), \text{mean}(e_2, e_3, ...)), \text{mean}(e_3, e_4, ...))$, where $e_1, e_2, e_3, \dots$ are the scores for the different exercises.
+For exercise, iClicker and lab attendance grading, we will take the $\max(\text{mean}(e_1, e_2, ...), \text{mean}(e_2, e_3, ...)), \text{mean}(e_3, e_4, ...))$, where $e_1, e_2, e_3, \dots$ are the scores for the different exercises.
 The same applies for clicker participation points.
 This is in place to help a couple 
 students travelling in the first two weeks, but will be automatically applied for everyone so no need to request it.
 
-Once in a while, I will post some **challenge questions**. 
-These are not essential for learning the material and can be skipped. 
-Submit your answer at any time. 
-For each that you successfully solve, a week of iClicker participation will be waived 
-(it does not have to be the same week you submit the challenge question). 
-I will not post solutions for the challenge questions.
 
 
 ## Policy on the use of AI tools
 
-- Piazza discussion: use of AI tools is prohibited to compose or answer questions, with the exception of spell-checking tools. 
-- Homework: use of AI tools is prohibited, with the exception of spell-checking tools. 
+- Homework: these are primarily to prepare you for the close book quizzes. So do not use AI. 
 - Quizzes: use of AI tools is impossible (closed book, pen and paper). 
-- Project: if you think AI tool(s) will be used, explain the scope of their use in the project proposal. Also describe all 
-  uses in the final report. 
-  
+- Team project: responsible use of AI is allowed. Not using AI is also possible. Either way, each team member is responsible for all contents and we will use oral examinations as part of the assessment. 
+
+
 
 
 ## Office hours
