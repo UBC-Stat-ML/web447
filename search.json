@@ -355,7 +355,7 @@
     "href": "w07_quiz1/topic03_logistics.html",
     "title": "Logistics",
     "section": "",
-    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics, including simple calculator permitted).",
+    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics permitted, even simple calculators are not allowed).",
     "crumbs": [
       "Quiz 1",
       "Logistics"
@@ -366,7 +366,7 @@
     "href": "w07_quiz1/topic03_logistics.html#what-to-bring",
     "title": "Logistics",
     "section": "",
-    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics, including simple calculator permitted).",
+    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics permitted, even simple calculators are not allowed).",
     "crumbs": [
       "Quiz 1",
       "Logistics"
@@ -4523,14 +4523,14 @@
     "href": "index.html",
     "title": "Syllabus: STAT405 Bayesian Statistics",
     "section": "",
-    "text": "Caution\n\n\n\nPage under construction: information on this page may change."
+    "text": "Bayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.\nIn STAT 405, you will:\n\ndesign probabilistic models to approach real-world inferential problems;\nperform inference using Bayesian modelling languages;\ncritically assess, debug, and iteratively improve Bayesian workflows;\ndevelop and analyze custom posterior approximation machinery.\n\nNote: this course was called 447C in previous years."
   },
   {
     "objectID": "index.html#course-description",
     "href": "index.html#course-description",
     "title": "Syllabus: STAT405 Bayesian Statistics",
-    "section": "Course description",
-    "text": "Course description\nBayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.\nIn STAT 405, you will:\n\ndesign probabilistic models to approach real-world inferential problems;\nperform inference using Bayesian modelling languages;\ncritically assess, debug, and iteratively improve Bayesian workflows;\ndevelop and analyze custom posterior approximation machinery.\n\nNote: this course was called 447C in previous years."
+    "section": "",
+    "text": "Bayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.\nIn STAT 405, you will:\n\ndesign probabilistic models to approach real-world inferential problems;\nperform inference using Bayesian modelling languages;\ncritically assess, debug, and iteratively improve Bayesian workflows;\ndevelop and analyze custom posterior approximation machinery.\n\nNote: this course was called 447C in previous years."
   },
   {
     "objectID": "index.html#lecture-time-and-place",
@@ -5744,7 +5744,7 @@
     "href": "w11_quiz2/topic03_q2_logistics.html",
     "title": "Logistics",
     "section": "",
-    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics, permitted, even simple calculators are not allowed).",
+    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics permitted, even simple calculators are not allowed).",
     "crumbs": [
       "Quiz 2",
       "Logistics"
@@ -5755,7 +5755,7 @@
     "href": "w11_quiz2/topic03_q2_logistics.html#what-to-bring",
     "title": "Logistics",
     "section": "",
-    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics, permitted, even simple calculators are not allowed).",
+    "text": "You only need pencil, eraser, student or government id.\nThe quiz is closed book (in particular, no electronics permitted, even simple calculators are not allowed).",
     "crumbs": [
       "Quiz 2",
       "Logistics"
@@ -6250,7 +6250,7 @@
     "href": "syllabus.html",
     "title": "Syllabus: STAT405 Bayesian Statistics",
     "section": "",
-    "text": "Caution\n\n\n\nPage under construction: information on this page may change.",
+    "text": "Bayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.\nIn STAT 405, you will:\n\ndesign probabilistic models to approach real-world inferential problems;\nperform inference using Bayesian modelling languages;\ncritically assess, debug, and iteratively improve Bayesian workflows;\ndevelop and analyze custom posterior approximation machinery.\n\nNote: this course was called 447C in previous years.",
     "crumbs": [
       "Syllabus"
     ]
@@ -6259,8 +6259,8 @@
     "objectID": "syllabus.html#course-description",
     "href": "syllabus.html#course-description",
     "title": "Syllabus: STAT405 Bayesian Statistics",
-    "section": "Course description",
-    "text": "Course description\nBayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.\nIn STAT 405, you will:\n\ndesign probabilistic models to approach real-world inferential problems;\nperform inference using Bayesian modelling languages;\ncritically assess, debug, and iteratively improve Bayesian workflows;\ndevelop and analyze custom posterior approximation machinery.\n\nNote: this course was called 447C in previous years.",
+    "section": "",
+    "text": "Bayesian inference is a flexible and powerful approach to modeling reality, making optimal predictions from data, and quantifying uncertainty in a coherent manner. Thanks to their versatility, Bayesian methods are now widely used in virtually all fields of science, engineering, and beyond.\nIn STAT 405, you will:\n\ndesign probabilistic models to approach real-world inferential problems;\nperform inference using Bayesian modelling languages;\ncritically assess, debug, and iteratively improve Bayesian workflows;\ndevelop and analyze custom posterior approximation machinery.\n\nNote: this course was called 447C in previous years.",
     "crumbs": [
       "Syllabus"
     ]
